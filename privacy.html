@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 - 纸飞机:Telegraph</title>
+<style>
+  :root {
+    --primary: #496672;
+    --primary-light: #6e8f9b;
+    --bg: #f4f7f9;
+    --card: #ffffff;
+    --text: #1f2933;
+    --muted: #616e7c;
+    --border: #e4e9ee;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.75; padding: 36px 16px;
+  }
+  .container {
+    max-width: 780px; margin: 0 auto; background: var(--card);
+    border-radius: 16px; border: 1px solid var(--border);
+    box-shadow: 0 8px 28px rgba(31, 41, 51, 0.06); overflow: hidden;
+  }
+  .hero {
+    background: linear-gradient(135deg, var(--primary-light), var(--primary));
+    color: #fff; padding: 32px 36px;
+  }
+  .hero h1 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+  .hero p { font-size: 13.5px; opacity: 0.9; }
+  .content { padding: 30px 36px 38px; }
+  h2 {
+    font-size: 17px; font-weight: 700; color: var(--primary);
+    margin: 24px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border);
+  }
+  h2:first-child { margin-top: 0; }
+  p, li { font-size: 14.5px; color: #323f4b; margin-bottom: 8px; }
+  ul { padding-left: 20px; margin-bottom: 12px; }
+  .note {
+    background: #f0f5f7; border-left: 4px solid var(--primary-light);
+    padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 14px 0; font-size: 13.5px;
+  }
+  .footer {
+    border-top: 1px solid var(--border); padding: 18px 36px;
+    font-size: 12.5px; color: var(--muted); text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>纸飞机:Telegraph 隐私政策 (Privacy Policy)</h1>
+      <p>生效与更新日期：2026 年 12 月 11 日 · 适用平台：Windows 桌面端</p>
+    </div>
+    <div class="content">
+      <h2>1. 引言与核心承诺</h2>
+      <p>欢迎使用 <strong>纸飞机:Telegraph</strong>（以下简称“本应用”）。我们高度重视您的隐私与数据安全。本隐私政策旨在清晰说明本应用如何处理信息以及您享有的权利。</p>
+      <div class="note">
+        <strong>零账号收集原则：</strong>本应用为免登录即时聊天工具，<strong>不要求注册账号</strong>，不收集您的手机号、电子邮箱、真实姓名、身份证号、通讯录、地理位置或设备唯一广告标识符。
+      </div>
+
+      <h2>2. 我们处理的信息类型</h2>
+      <ul>
+        <li><strong>临时随机游客身份</strong>：应用启动时仅在您的本地设备上随机生成临时昵称（如“星河橘猫82”）及随机会话标识，用于在同一频道内区分发言者。您可随时在应用内修改昵称，关闭应用后临时会话即自动终止。</li>
+        <li><strong>实时聊天内容</strong>：您在公共频道或 1 对 1 私聊中主动发送的文字、动态表情、图片及文件，仅通过实时通信通道（MQTT）进行即时转发。本应用不建立用户行为画像，不将您的聊天内容用于广告投放或向第三方出售。</li>
+        <li><strong>本地安全审核</strong>：为维护公共频道秩序与设备安全，您在发送图片或文件前，本应用会在本地校验文件头格式、禁止高危可执行文件，并可能使用公开威胁情报哈希接口校验文件摘要（仅发送不可逆的 SHA-256 哈希值，不上传您的原始文件内容）。</li>
+      </ul>
+
+      <h2>3. 本地存储与缓存</h2>
+      <p>为保障界面流畅渲染与正常更新，本应用仅会在您的 Windows 本机 <code>%LOCALAPPDATA%</code> 目录中保存必要的运行时缓存（如 WebView2 渲染缓存与组件校验缓存）。您可随时通过关闭应用或手动删除对应缓存目录彻底清除本地数据。</p>
+
+      <h2>4. 第三方服务说明</h2>
+      <ul>
+        <li><strong>实时消息转发通道</strong>：群聊与私聊消息依赖公共实时消息代理（<code>broker.emqx.io</code>）进行网络路由转发。请勿在公共频道发送密码、银行卡号、身份证照片等高度敏感的个人隐私信息。</li>
+        <li><strong>系统组件</strong>：本应用使用 Windows 系统内置的 Microsoft Edge WebView2 运行时渲染界面。</li>
+      </ul>
+
+      <h2>5. 未成年人保护</h2>
+      <p>本应用面向具备相应民事行为能力的用户。若您为未满 18 周岁的未成年人，请在监护人的指导与同意下使用本应用。</p>
+
+      <h2>6. 隐私政策的更新与联系我们</h2>
+      <p>随着功能迭代，我们可能会适时更新本隐私政策，更新后的版本将在本页面公示并标注最新生效日期。如您对本隐私政策有任何疑问、建议或数据相关诉求，请通过以下方式联系开发者：</p>
+      <ul>
+        <li>项目支持页：<a href="https://github.com/ghostcatkk/td-release-host" target="_blank" rel="noopener">https://github.com/ghostcatkk/td-release-host</a></li>
+      </ul>
+    </div>
+    <div class="footer">
+      © 2026 纸飞机:Telegraph · 保留所有权利
+    </div>
+  </div>
+</body>
+</html>
